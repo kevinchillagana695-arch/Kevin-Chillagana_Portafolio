@@ -1,0 +1,24 @@
+.about__content {
+    width: 80%;
+    margin: 0 auto;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+.about__title{
+    color: aliceblue;
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.about__paragraph{
+    color: #C49AFF;
+    font-size: 15px;
+
+}
+
+.about__paragraph_2{
+    color: #CFC1E3;
+    font-size: 20px;
+    display: block;
+}

@@ -1,0 +1,120 @@
+
+.principal {
+    display: flex;                    
+    flex-direction: column;           
+    align-items: center;             
+    gap: 24px;                        
+    width: 80%;                       
+    margin: 40px auto;                
+    font-family: "Poppins", sans-serif;
+}
+
+
+.principal__retrato {
+    width: 180px;                   
+    height: 190px;                    
+    background-color: #4B257A;     
+    border-radius: 50%;           
+    display: flex;                  
+    align-items: center;            
+    justify-content: center;         
+}
+
+
+.principal__imagen {
+    width: 150px;                     
+    max-width: 100%;                 
+    height: auto;                    
+    display: block;                
+}
+
+
+.contenido {
+    padding: 0;                     
+    margin: 0;                       
+}
+
+
+.principal__texto {
+    color: #C49AFF;                  
+    font-size: 15px;                 
+    font-weight: 500;                 
+    padding: 0;                       
+    margin: 0 0 24px;                 
+}
+
+
+.presentacion__introduccion {
+    color: #CFC1E3;                  
+    font-size: 15px;                 
+    font-weight: 400;                 
+    padding: 0;                       
+    margin: 0 0 16px;               
+}
+
+
+.principal__titulo {
+    color: #F8F5FF;                   
+    font-size: 28px;                  
+    font-weight: 700;                
+    line-height: 1.25;              
+    padding: 0;                       
+    margin: 0;                        
+}
+
+
+.principal__titulo span {
+    color: #C49AFF;                  
+    display: block;              
+}
+
+
+.principal__nota {
+    color: #CFC1E3;                  
+    font-size: 15px;                
+    font-weight: 400;                
+    padding: 0;                      
+    margin: 16px 0 0;                
+}
+
+
+@media (width >= 700px) {
+    .principal {
+        flex-direction: row;        
+    }
+}
+
+
+@media (width >= 1200px) {
+    .principal {
+        gap: 40px;                  
+        margin: 60px auto;           
+    }
+
+    .principal__retrato {
+        width: 275px;               
+        height: 300px;              
+        justify-content: flex-end;  
+    }
+
+    .principal__imagen {
+        width: 240px;               
+    }
+
+    .principal__texto {
+        font-size: 20px;             
+        margin: 0 0 40px;            
+    }
+
+    .presentacion__introduccion {
+        font-size: 20px;            
+    }
+
+    .principal__titulo {
+        font-size: 48px;            
+    }
+
+    .principal__nota {
+        font-size: 18px;             
+    }
+}
